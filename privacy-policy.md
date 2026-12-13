@@ -1,10 +1,9 @@
 # Mirsal Privacy Policy
 
-**Effective date:** [EFFECTIVE DATE]
-**Last updated:** [EFFECTIVE DATE]
+**Effective date:** December 13, 2026\
+**Last updated:** December 13, 2026
 
-This Privacy Policy explains how [COMPANY LEGAL NAME] ("**Mirsal**", "**we**", "**us**") collects,
-uses, shares, and protects personal information when you use the Mirsal website, web application,
+This Privacy Policy explains how Mirsal ("**we**", "**us**") collects, uses, shares, and protects personal information when you use the Mirsal website, web application,
 and desktop application (together, the "**Service**").
 
 Mirsal is a business tool. Businesses use it to manage their catalog, customers, and orders, and to
@@ -103,7 +102,7 @@ We share information only as needed to run the Service, with the following servi
 | **Resend** | Delivering service emails | Recipient email address and email content |
 | **OpenAI** | Photo autofill: suggesting product details from product photos | Up to four product photos per request. Requests are made with storage disabled. Customer data, messages, and imported files are **not** sent. |
 | **Backblaze** (B2 cloud storage) | Storing imported files and product images | Imported files and product images |
-| [HOSTING PROVIDER] | Hosting our servers and databases | All information stored in the Service |
+| **Railway** and **Netlify** (cloud hosting) | Hosting our servers, databases, and website | All information stored in the Service |
 
 We may also disclose information:
 
@@ -145,11 +144,11 @@ Our use of information received from Meta's platforms (Facebook, Instagram, and 
 
 You can ask us to delete your information at any time:
 
-- **Mirsal users (business owners and staff):** email **[PRIVACY EMAIL]** from the email address on
+- **Mirsal users (business owners and staff):** email **abdul.assi03@gmail.com** from the email address on
   your account and ask us to delete your account. Business owners can ask us to delete their entire
   business workspace, including its customers, orders, and conversation history.
 - **People who messaged a business through Facebook, Instagram, or WhatsApp:** contact the business
-  you messaged, or email **[PRIVACY EMAIL]** with the name of the business, the platform you used,
+  you messaged, or email **abdul.assi03@gmail.com** with the name of the business, the platform you used,
   and your profile name, username, or WhatsApp number so we can find the conversation. We will work
   with the business to handle your request.
 
@@ -189,7 +188,7 @@ Depending on where you live, you may have the right to:
 - Withdraw consent where we rely on consent.
 - Lodge a complaint with your local data protection authority.
 
-To exercise these rights, email **[PRIVACY EMAIL]**. If your information is held on behalf of a
+To exercise these rights, email **abdul.assi03@gmail.com**. If your information is held on behalf of a
 business (section 1), we will refer your request to that business or help it respond.
 
 ## 11. International transfers
@@ -211,6 +210,5 @@ changes take effect.
 
 ## 14. Contact us
 
-[COMPANY LEGAL NAME]
-[POSTAL ADDRESS]
-Email: **[PRIVACY EMAIL]**
+Mirsal\
+Email: **abdul.assi03@gmail.com**
