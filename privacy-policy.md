@@ -3,8 +3,10 @@
 **Effective date:** December 13, 2026\
 **Last updated:** December 20, 2026
 
-This Privacy Policy explains how Khuyot ("**we**", "**us**") collects, uses, shares, and protects personal information when you use the Khuyot website, web application,
-and desktop application (together, the "**Service**").
+Khuyot is operated by Vult Media ("**Vult Media**", "**we**", "**us**"), based in Montreal, Quebec,
+Canada. This Privacy Policy explains how we collect, use, share, and protect personal information
+when you use the Khuyot website, web application, and desktop application (together, the
+"**Service**").
 
 Khuyot is a business tool. Businesses use it to manage their catalog, customers, and orders, and to
 reply to their customers' messages from Facebook Messenger, Instagram, and WhatsApp in one shared
@@ -13,10 +15,11 @@ inbox.
 ## 1. Who is responsible for your information
 
 - **Account information.** For the information about people who sign up for or are invited to Khuyot
-  (business owners and their staff), Khuyot is responsible for that information (the "controller").
+  (business owners and their staff), Vult Media is responsible for that information (the
+  "controller").
 - **Business data.** For the information a business stores or receives through Khuyot about its own
   customers (customer records, orders, and inbox conversations), **the business is responsible** for
-  that information, and Khuyot processes it on the business's behalf and according to its
+  that information, and Vult Media processes it on the business's behalf and according to its
   instructions (as a "processor"). If you are a customer of a business that uses Khuyot and you have
   a question about your information, please contact that business first. We will help the business
   respond.
@@ -109,7 +112,7 @@ We may also disclose information:
 - **Within a business:** information in a business's Khuyot workspace is visible to that business's
   staff according to the roles and permissions the business assigns.
 - **For legal reasons:** when required by law, regulation, legal process, or a valid government
-  request, or to protect the rights, property, or safety of Khuyot, our users, or others.
+  request, or to protect the rights, property, or safety of Vult Media, our users, or others.
 - **In a business transfer:** as part of a merger, acquisition, or sale of assets, subject to this
   Policy.
 
@@ -210,5 +213,6 @@ changes take effect.
 
 ## 14. Contact us
 
-Khuyot\
+Vult Media\
+Montreal, Quebec, Canada\
 Email: **abdul.assi03@gmail.com**
