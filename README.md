@@ -1,6 +1,6 @@
-# Mirsal legal documents
+# Khuyot legal documents
 
-Public legal and policy documents for Mirsal (مرسال).
+Public legal and policy documents for Khuyot (خيوط).
 
 | Document | File |
 | --- | --- |

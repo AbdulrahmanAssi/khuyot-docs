@@ -1,23 +1,26 @@
-# Mirsal Privacy Policy
+# Khuyot Privacy Policy
 
 **Effective date:** December 13, 2026\
-**Last updated:** December 13, 2026
+**Last updated:** December 20, 2026
 
-This Privacy Policy explains how Mirsal ("**we**", "**us**") collects, uses, shares, and protects personal information when you use the Mirsal website, web application,
+This Privacy Policy explains how Khuyot ("**we**", "**us**") collects, uses, shares, and protects personal information when you use the Khuyot website, web application,
 and desktop application (together, the "**Service**").
 
-Mirsal is a business tool. Businesses use it to manage their catalog, customers, and orders, and to
+Khuyot (خيوط) was previously called Mirsal (مرسال). The name change does not change how we handle
+personal information.
+
+Khuyot is a business tool. Businesses use it to manage their catalog, customers, and orders, and to
 reply to their customers' messages from Facebook Messenger, Instagram, and WhatsApp in one shared
 inbox.
 
 ## 1. Who is responsible for your information
 
-- **Account information.** For the information about people who sign up for or are invited to Mirsal
-  (business owners and their staff), Mirsal is responsible for that information (the "controller").
-- **Business data.** For the information a business stores or receives through Mirsal about its own
+- **Account information.** For the information about people who sign up for or are invited to Khuyot
+  (business owners and their staff), Khuyot is responsible for that information (the "controller").
+- **Business data.** For the information a business stores or receives through Khuyot about its own
   customers (customer records, orders, and inbox conversations), **the business is responsible** for
-  that information, and Mirsal processes it on the business's behalf and according to its
-  instructions (as a "processor"). If you are a customer of a business that uses Mirsal and you have
+  that information, and Khuyot processes it on the business's behalf and according to its
+  instructions (as a "processor"). If you are a customer of a business that uses Khuyot and you have
   a question about your information, please contact that business first. We will help the business
   respond.
 
@@ -35,7 +38,7 @@ inbox.
 
 ### 2.2 Business data
 
-Information a business enters into or imports into Mirsal, including:
+Information a business enters into or imports into Khuyot, including:
 
 - **Catalog:** products, prices, and product images.
 - **Customers:** names, phone numbers, email addresses, delivery addresses, preferred language and
@@ -48,7 +51,7 @@ Information a business enters into or imports into Mirsal, including:
 ### 2.3 Messaging channel data
 
 When a business connects its Facebook Page, Instagram professional account, or WhatsApp Business
-number to Mirsal, we receive and store, on the business's behalf:
+number to Khuyot, we receive and store, on the business's behalf:
 
 - **Messages** exchanged between the business and its customers on that channel, including text,
   photos, audio, video, files, reactions, replies, and delivery/read status.
@@ -60,7 +63,7 @@ number to Mirsal, we receive and store, on the business's behalf:
 - **Platform identifiers** for the person and the conversation, which we use to deliver messages to
   the right place.
 - **Connection credentials** (access tokens) that the platform issues to the business. We store these
-  encrypted and never show them to Mirsal users.
+  encrypted and never show them to Khuyot users.
 
 We only receive messages sent to channels that a business has chosen to connect. We do not access a
 person's other messages, contacts, or accounts.
@@ -68,7 +71,7 @@ person's other messages, contacts, or accounts.
 ### 2.4 Technical and usage information
 
 - Basic technical information needed to operate and secure the Service, such as request logs, error
-  information, and the version of the Mirsal desktop application you are using.
+  information, and the version of the Khuyot desktop application you are using.
 - The desktop application stores your display preferences (theme and language) on your device.
 
 We do **not** use advertising trackers or third-party analytics, and we do not sell personal
@@ -106,10 +109,10 @@ We share information only as needed to run the Service, with the following servi
 
 We may also disclose information:
 
-- **Within a business:** information in a business's Mirsal workspace is visible to that business's
+- **Within a business:** information in a business's Khuyot workspace is visible to that business's
   staff according to the roles and permissions the business assigns.
 - **For legal reasons:** when required by law, regulation, legal process, or a valid government
-  request, or to protect the rights, property, or safety of Mirsal, our users, or others.
+  request, or to protect the rights, property, or safety of Khuyot, our users, or others.
 - **In a business transfer:** as part of a merger, acquisition, or sale of assets, subject to this
   Policy.
 
@@ -121,8 +124,8 @@ Our use of information received from Meta's platforms (Facebook, Instagram, and 
 - We use this information only to provide the inbox features the connecting business requested.
 - We do not sell it, use it for advertising, or use it to build profiles of people outside the
   business's own customer relationship.
-- A business can disconnect a channel at any time from Mirsal. Disconnecting stops new messages from
-  being received and deletes the stored access token. A business can also remove Mirsal's access
+- A business can disconnect a channel at any time from Khuyot. Disconnecting stops new messages from
+  being received and deletes the stored access token. A business can also remove Khuyot's access
   from its Facebook, Instagram, or WhatsApp Business settings.
 
 ## 6. Data retention
@@ -130,7 +133,7 @@ Our use of information received from Meta's platforms (Facebook, Instagram, and 
 - **Account information** is kept while your account is active and deleted or anonymized after you
   ask us to delete it, except where we must keep it to meet legal obligations, resolve disputes, or
   enforce our agreements.
-- **Business data and conversation history** are kept for as long as the business keeps its Mirsal
+- **Business data and conversation history** are kept for as long as the business keeps its Khuyot
   workspace, so that the business keeps a complete record of its customer conversations and orders.
   When a channel is disconnected, the history already received remains available to the business
   unless the business asks us to delete it.
@@ -144,7 +147,7 @@ Our use of information received from Meta's platforms (Facebook, Instagram, and 
 
 You can ask us to delete your information at any time:
 
-- **Mirsal users (business owners and staff):** email **abdul.assi03@gmail.com** from the email address on
+- **Khuyot users (business owners and staff):** email **abdul.assi03@gmail.com** from the email address on
   your account and ask us to delete your account. Business owners can ask us to delete their entire
   business workspace, including its customers, orders, and conversation history.
 - **People who messaged a business through Facebook, Instagram, or WhatsApp:** contact the business
@@ -172,7 +175,7 @@ affecting your information, we will notify affected businesses and users as requ
 
 ## 9. Cookies
 
-The Mirsal web application uses essential, secure, HTTP-only cookies to keep you signed in. We do
+The Khuyot web application uses essential, secure, HTTP-only cookies to keep you signed in. We do
 not use advertising or analytics cookies. When a business connects a WhatsApp number, the connection
 page loads Meta's Facebook SDK, which may set its own cookies subject to
 [Meta's Privacy Policy](https://www.facebook.com/privacy/policy/).
@@ -210,5 +213,5 @@ changes take effect.
 
 ## 14. Contact us
 
-Mirsal\
+Khuyot\
 Email: **abdul.assi03@gmail.com**
