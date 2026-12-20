@@ -6,9 +6,6 @@
 This Privacy Policy explains how Khuyot ("**we**", "**us**") collects, uses, shares, and protects personal information when you use the Khuyot website, web application,
 and desktop application (together, the "**Service**").
 
-Khuyot (خيوط) was previously called Mirsal (مرسال). The name change does not change how we handle
-personal information.
-
 Khuyot is a business tool. Businesses use it to manage their catalog, customers, and orders, and to
 reply to their customers' messages from Facebook Messenger, Instagram, and WhatsApp in one shared
 inbox.
